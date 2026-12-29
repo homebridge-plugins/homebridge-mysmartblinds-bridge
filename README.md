@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://github.com/homebridge/homebridge/wiki/Verified-Plugins#verified-plugins"><img alt="Homebridge Verified" src="https://raw.githubusercontent.com/homebridge-plugins/homebridge-mysmartblinds-bridge/master/branding/Homebridge_x_MySmartBlinds.png" width="500px"></a>
+  <a href="https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge"><img alt="Homebridge MySmartBlinds Bridge" src="https://raw.githubusercontent.com/homebridge-plugins/homebridge-mysmartblinds-bridge/master/branding/Homebridge_x_MySmartBlinds.png" width="500px"></a>
 </p>
 
 # homebridge-mysmartblinds-bridge
 [![mit license](https://badgen.net/badge/license/MIT/red)](https://github.com/homebridge-plugins/homebridge-mysmartblinds-bridge/blob/master/LICENSE)
 [![npm](https://badgen.net/npm/v/homebridge-mysmartblinds-bridge)](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge)
 [![npm](https://badgen.net/npm/dt/homebridge-mysmartblinds-bridge)](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge)
-[![verified-by-homebridge](https://badgen.net/badge/homebridge/verified/purple)](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
+[![certified-by-homebridge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/homebridge/plugins/latest/assets/badges/homebridge-mysmartblinds-bridge.json&style=flat)](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge)
 
 [Homebridge](https://github.com/homebridge/homebridge) plugin that communicates with MySmartBlinds through the [MySmartBlinds Smart Bridge](https://www.tiltsmarthome.com/products/smart-hub?variant=31506970148929).  
 Configure your blinds and bridge with the official iOS or Android app first to use this Homebridge plugin.
